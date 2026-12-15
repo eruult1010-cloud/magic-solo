@@ -1,0 +1,31 @@
+<!doctype html><html lang="en"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Magic Solo · local QA</title><style>*{margin:0;border:0}body{background:#666;overflow:hidden}iframe{background:white;display:block;transform-origin:0 0}button{padding:7px 10px;margin-right:4px}#buttons{height:34px;background:white;white-space:nowrap}output{font:12px monospace}</style>
+<div id="buttons"><button id="fallback">Fallback</button><button id="reload">Reload</button><button id="topBtn">Top</button><button id="shop">Shop</button><button id="admin">Admin</button><button id="mine">Track</button><button id="spot">Spot</button><output id="result"></output></div>
+<iframe src="/" title="QA"></iframe>
+<script>
+const f=document.querySelector('iframe'),out=document.querySelector('output')
+let cls=0,lcp=0
+const heights={390:844,430:932,768:1024,1280:800,1440:900,1920:1080}
+function resize(w){f.width=w; f.height=heights[w]; f.style.transform='scale('+Math.min(1,document.documentElement.clientWidth/w)+')'}
+for(const w in heights){let b=document.createElement('button');b.innerText=w;b.onclick=()=>resize(w);buttons.prepend(b)}
+topBtn.onclick=()=>f.contentWindow.scrollTo(0,0)
+spot.onclick=()=>f.contentDocument.querySelector(".spotlight")?.scrollIntoView()
+admin.onclick=()=>f.contentWindow.location.hash="admin"
+shop.onclick=()=>f.contentWindow.location.hash="home"
+mine.onclick=()=>f.contentWindow.location.hash="track"
+resize(1280)
+f.onload=()=>{
+ const w=f.contentWindow;cls=0;lcp=0
+ f.contentDocument.documentElement.style.scrollbarWidth="none"
+ for(const type of ['largest-contentful-paint','layout-shift']){
+ try{new w.PerformanceObserver(list=>list.getEntries().forEach(e=>{if(type==='layout-shift'){if(!e.hadRecentInput)cls+=e.value}else{lcp=Math.round(e.startTime)}})).observe({type,buffered:true})}catch{}
+ }
+}
+setInterval(()=>{
+const d=f.contentDocument;if(!d)return
+const v=d.querySelector('video')
+const w=d.documentElement
+out.textContent=[w.clientWidth+'/'+w.scrollWidth,'imagesFailed='+[...d.images].filter(i=>i.complete&&!i.naturalWidth).length,v?(v.paused?'pause':'play')+Math.floor(v.currentTime)+' '+v.videoWidth:'still',d.fonts.status,'LCP '+lcp,'CLS '+cls.toFixed(3),'y'+Math.round(w.scrollTop),'intro'+!!d.querySelector('.reveal')].join(' ')
+},120)
+fallback.onclick=()=>f.contentDocument.querySelector("video")?.dispatchEvent(new Event("error"))
+reload.onclick=()=>f.contentWindow.location.reload()
+</script></html>

@@ -1,0 +1,596 @@
+[
+  {
+    "id": "sample-0",
+    "name": "Цахилгаан гитар",
+    "category": "Гитар",
+    "brand": "Demo A",
+    "description": "Өсгөгчид холбож, цэвэрхэн аялгуунаас рок хэмнэл хүртэл өөр өөр дуугаралт туршаарай.",
+    "spec": "6 чавхдас",
+    "images": [
+      "/img/p0.webp"
+    ],
+    "variants": [
+      {
+        "label": "Sunburst",
+        "price": 1250000,
+        "stock": 4
+      },
+      {
+        "label": "Black",
+        "price": 1300000,
+        "stock": 2,
+        "photo": "/img/a0.webp"
+      }
+    ],
+    "featured": true,
+    "fresh": false,
+    "archived": false,
+    "version": 1,
+    "reference": "https://www.facebook.com/permalink.php?story_fbid=pfbid0AYP5KmJtrzzVvBfzhkHCwk9sZxvCDrL4PWR1NFxhx99iAM2FRjA3KwLpzLTv4bxxl&id=61592279054910",
+    "confidence": "Demo only, no verified SKU or inventory"
+  },
+  {
+    "id": "sample-1",
+    "name": "Акустик гитар",
+    "category": "Гитар",
+    "brand": "Demo B",
+    "description": "Дуу дагаж тоглохдоо хүзүүний өргөн, чавхдасны өндрийг өөрийн гарт тааруулж сонгоорой.",
+    "spec": "6 чавхдас",
+    "images": [
+      "/img/p1.webp"
+    ],
+    "variants": [
+      {
+        "label": "Natural",
+        "price": 450000,
+        "stock": 8
+      },
+      {
+        "label": "Black",
+        "price": 500000,
+        "stock": 2,
+        "photo": "/img/a1.webp"
+      }
+    ],
+    "featured": false,
+    "fresh": true,
+    "archived": false,
+    "version": 1,
+    "reference": "https://www.facebook.com/permalink.php?story_fbid=pfbid0AYP5KmJtrzzVvBfzhkHCwk9sZxvCDrL4PWR1NFxhx99iAM2FRjA3KwLpzLTv4bxxl&id=61592279054910",
+    "confidence": "Demo only, no verified SKU or inventory"
+  },
+  {
+    "id": "sample-2",
+    "name": "Их төгөлдөр хуур",
+    "category": "Төгөлдөр хуур",
+    "brand": "Demo C",
+    "description": "Танхимд эгшиг хэрхэн цуурайтаж, зөөлөн даралтанд товчлуур хэрхэн хариулахыг сонсоорой.",
+    "spec": "88 товчлуур",
+    "images": [
+      "/img/p2.webp"
+    ],
+    "variants": [
+      {
+        "label": "Black",
+        "price": 12500000,
+        "stock": 0
+      }
+    ],
+    "featured": true,
+    "fresh": false,
+    "archived": false,
+    "version": 1,
+    "reference": "https://www.facebook.com/permalink.php?story_fbid=pfbid0AYP5KmJtrzzVvBfzhkHCwk9sZxvCDrL4PWR1NFxhx99iAM2FRjA3KwLpzLTv4bxxl&id=61592279054910",
+    "confidence": "Demo only, no verified SKU or inventory"
+  },
+  {
+    "id": "sample-3",
+    "name": "Бөмбөрийн иж бүрдэл",
+    "category": "Бөмбөр",
+    "brand": "Demo A",
+    "description": "Иж бүрдэл сонгохдоо өрөөний хэмжээ болон бэлтгэл хийх орчноо тооцоорой.",
+    "spec": "5 бөмбөр",
+    "images": [
+      "/img/p3.webp"
+    ],
+    "variants": [
+      {
+        "label": "Red",
+        "price": 1850000,
+        "stock": 2
+      }
+    ],
+    "featured": false,
+    "fresh": true,
+    "archived": false,
+    "version": 1,
+    "reference": "https://www.facebook.com/permalink.php?story_fbid=pfbid0AYP5KmJtrzzVvBfzhkHCwk9sZxvCDrL4PWR1NFxhx99iAM2FRjA3KwLpzLTv4bxxl&id=61592279054910",
+    "confidence": "Demo only, no verified SKU or inventory"
+  },
+  {
+    "id": "sample-4",
+    "name": "Саксофон",
+    "category": "Үлээвэр хөгжим",
+    "brand": "Demo B",
+    "description": "Хошуу, хэлний сонголт амьсгалын хүч болон өнгө аяст хэрхэн нөлөөлөхийг туршаарай.",
+    "spec": "Альт",
+    "images": [
+      "/img/p4.webp"
+    ],
+    "variants": [
+      {
+        "label": "Gold",
+        "price": 1450000,
+        "stock": 3
+      }
+    ],
+    "featured": true,
+    "fresh": false,
+    "archived": false,
+    "version": 1,
+    "reference": "https://www.facebook.com/permalink.php?story_fbid=pfbid0AYP5KmJtrzzVvBfzhkHCwk9sZxvCDrL4PWR1NFxhx99iAM2FRjA3KwLpzLTv4bxxl&id=61592279054910",
+    "confidence": "Demo only, no verified SKU or inventory"
+  },
+  {
+    "id": "sample-5",
+    "name": "Хийл",
+    "category": "Чавхдаст хөгжим",
+    "brand": "Demo C",
+    "description": "Зэмсгийн хэмжээг сонгохдоо зүүн гар, бугуйгаа чангалалгүй барьж чадаж байгаа эсэхээ шалгаарай.",
+    "spec": "4 чавхдас",
+    "images": [
+      "/img/p5.webp"
+    ],
+    "variants": [
+      {
+        "label": "Brown",
+        "price": 560000,
+        "stock": 2
+      }
+    ],
+    "featured": true,
+    "fresh": false,
+    "archived": false,
+    "version": 1,
+    "reference": "https://www.facebook.com/permalink.php?story_fbid=pfbid0AYP5KmJtrzzVvBfzhkHCwk9sZxvCDrL4PWR1NFxhx99iAM2FRjA3KwLpzLTv4bxxl&id=61592279054910",
+    "confidence": "Demo only, no verified SKU or inventory"
+  },
+  {
+    "id": "sample-6",
+    "name": "Микрофон",
+    "category": "Микрофон",
+    "brand": "Demo A",
+    "description": "Дуулах болон яриа бичих орчноосоо хамааран холболт, дуу авах чиглэлийг сонгоорой.",
+    "spec": "Ширээний",
+    "images": [
+      "/img/p6.webp"
+    ],
+    "variants": [
+      {
+        "label": "Chrome",
+        "price": 240000,
+        "stock": 4
+      }
+    ],
+    "featured": false,
+    "fresh": true,
+    "archived": false,
+    "version": 1,
+    "reference": "https://www.facebook.com/permalink.php?story_fbid=pfbid0AYP5KmJtrzzVvBfzhkHCwk9sZxvCDrL4PWR1NFxhx99iAM2FRjA3KwLpzLTv4bxxl&id=61592279054910",
+    "confidence": "Demo only, no verified SKU or inventory"
+  },
+  {
+    "id": "sample-7",
+    "name": "Үкүлэлэ",
+    "category": "Чавхдаст хөгжим",
+    "brand": "Demo B",
+    "description": "Авсаархан чавхдаст хөгжим сонирхож байвал хэдэн аккорд дарж, гартаа тааруулж үзээрэй.",
+    "spec": "4 чавхдас",
+    "images": [
+      "/img/p7.webp"
+    ],
+    "variants": [
+      {
+        "label": "Natural",
+        "price": 185000,
+        "stock": 8
+      },
+      {
+        "label": "Black",
+        "price": 235000,
+        "stock": 2,
+        "photo": "/img/a2.webp"
+      }
+    ],
+    "featured": false,
+    "fresh": false,
+    "archived": false,
+    "version": 1,
+    "reference": "https://www.facebook.com/permalink.php?story_fbid=pfbid0AYP5KmJtrzzVvBfzhkHCwk9sZxvCDrL4PWR1NFxhx99iAM2FRjA3KwLpzLTv4bxxl&id=61592279054910",
+    "confidence": "Demo only, no verified SKU or inventory"
+  },
+  {
+    "id": "sample-8",
+    "name": "Цахилгаан төгөлдөр хуур",
+    "category": "Төгөлдөр хуур",
+    "brand": "Demo C",
+    "description": "Гэртээ давтах бол товчлуурын мэдрэмж, чихэвчний холболтыг шалгаж үзээрэй.",
+    "spec": "88 товчлуур",
+    "images": [
+      "/img/p8.webp"
+    ],
+    "variants": [
+      {
+        "label": "Black",
+        "price": 1680000,
+        "stock": 1
+      }
+    ],
+    "featured": false,
+    "fresh": true,
+    "archived": false,
+    "version": 1,
+    "reference": "https://www.facebook.com/permalink.php?story_fbid=pfbid0AYP5KmJtrzzVvBfzhkHCwk9sZxvCDrL4PWR1NFxhx99iAM2FRjA3KwLpzLTv4bxxl&id=61592279054910",
+    "confidence": "Demo only, no verified SKU or inventory"
+  },
+  {
+    "id": "edition-a3",
+    "name": "Цахилгаан гитар · Mint",
+    "category": "Гитар",
+    "brand": "Demo A",
+    "images": [
+      "/img/a3.webp"
+    ],
+    "spec": "6 чавхдас",
+    "description": "Гитарын хүзүүг барьж үзээд, эхний хэдэн лад дээр аккорд дарахад эвтэйхэн эсэхийг шалгаарай.",
+    "variants": [
+      {
+        "label": "Seafoam",
+        "price": 1180000,
+        "stock": 4
+      }
+    ],
+    "featured": true,
+    "fresh": true,
+    "version": 1,
+    "archived": false,
+    "reference": "https://www.facebook.com/permalink.php?story_fbid=pfbid0AYP5KmJtrzzVvBfzhkHCwk9sZxvCDrL4PWR1NFxhx99iAM2FRjA3KwLpzLTv4bxxl&id=61592279054910",
+    "confidence": "Demo only, no verified SKU or inventory"
+  },
+  {
+    "id": "edition-a4",
+    "name": "Цахилгаан гитар · Ember",
+    "category": "Гитар",
+    "brand": "Demo B",
+    "images": [
+      "/img/a4.webp"
+    ],
+    "spec": "6 чавхдас",
+    "description": "Гитарын хүзүүг барьж үзээд, эхний хэдэн лад дээр аккорд дарахад эвтэйхэн эсэхийг шалгаарай.",
+    "variants": [
+      {
+        "label": "Cherry",
+        "price": 1650000,
+        "stock": 3
+      }
+    ],
+    "featured": false,
+    "fresh": true,
+    "version": 1,
+    "archived": false,
+    "reference": "https://www.facebook.com/permalink.php?story_fbid=pfbid0AYP5KmJtrzzVvBfzhkHCwk9sZxvCDrL4PWR1NFxhx99iAM2FRjA3KwLpzLTv4bxxl&id=61592279054910",
+    "confidence": "Demo only, no verified SKU or inventory"
+  },
+  {
+    "id": "edition-a5",
+    "name": "Сонгодог гитар",
+    "category": "Гитар",
+    "brand": "Demo C",
+    "images": [
+      "/img/a5.webp"
+    ],
+    "spec": "Нейлон чавхдас",
+    "description": "Гитарын хүзүүг барьж үзээд, эхний хэдэн лад дээр аккорд дарахад эвтэйхэн эсэхийг шалгаарай.",
+    "variants": [
+      {
+        "label": "Honey",
+        "price": 485000,
+        "stock": 6
+      }
+    ],
+    "featured": false,
+    "fresh": true,
+    "version": 1,
+    "archived": false,
+    "reference": "https://www.facebook.com/permalink.php?story_fbid=pfbid0AYP5KmJtrzzVvBfzhkHCwk9sZxvCDrL4PWR1NFxhx99iAM2FRjA3KwLpzLTv4bxxl&id=61592279054910",
+    "confidence": "Demo only, no verified SKU or inventory"
+  },
+  {
+    "id": "edition-a6",
+    "name": "Басс гитар · Sunset",
+    "category": "Басс гитар",
+    "brand": "Demo A",
+    "images": [
+      "/img/a6.webp"
+    ],
+    "spec": "4 чавхдас",
+    "description": "Бөмбөрийн хэмнэл дээр нам өнгөөр ая тоглож, чавхдасны мэдрэмжийг харьцуулж үзээрэй.",
+    "variants": [
+      {
+        "label": "Sunburst",
+        "price": 1370000,
+        "stock": 2
+      }
+    ],
+    "featured": false,
+    "fresh": true,
+    "version": 1,
+    "archived": false,
+    "reference": "https://www.facebook.com/permalink.php?story_fbid=pfbid0AYP5KmJtrzzVvBfzhkHCwk9sZxvCDrL4PWR1NFxhx99iAM2FRjA3KwLpzLTv4bxxl&id=61592279054910",
+    "confidence": "Demo only, no verified SKU or inventory"
+  },
+  {
+    "id": "edition-a7",
+    "name": "Басс гитар · Pearl",
+    "category": "Басс гитар",
+    "brand": "Demo B",
+    "images": [
+      "/img/a7.webp"
+    ],
+    "spec": "4 чавхдас",
+    "description": "Бөмбөрийн хэмнэл дээр нам өнгөөр ая тоглож, чавхдасны мэдрэмжийг харьцуулж үзээрэй.",
+    "variants": [
+      {
+        "label": "Ivory",
+        "price": 1580000,
+        "stock": 5
+      }
+    ],
+    "featured": false,
+    "fresh": false,
+    "version": 1,
+    "archived": false,
+    "reference": "https://www.facebook.com/permalink.php?story_fbid=pfbid0AYP5KmJtrzzVvBfzhkHCwk9sZxvCDrL4PWR1NFxhx99iAM2FRjA3KwLpzLTv4bxxl&id=61592279054910",
+    "confidence": "Demo only, no verified SKU or inventory"
+  },
+  {
+    "id": "edition-a8",
+    "name": "Акустик гитар · Folk",
+    "category": "Гитар",
+    "brand": "Demo C",
+    "images": [
+      "/img/a8.webp"
+    ],
+    "spec": "6 чавхдас",
+    "description": "Гитарын хүзүүг барьж үзээд, эхний хэдэн лад дээр аккорд дарахад эвтэйхэн эсэхийг шалгаарай.",
+    "variants": [
+      {
+        "label": "Walnut",
+        "price": 690000,
+        "stock": 1
+      }
+    ],
+    "featured": false,
+    "fresh": false,
+    "version": 1,
+    "archived": false,
+    "reference": "https://www.facebook.com/permalink.php?story_fbid=pfbid0AYP5KmJtrzzVvBfzhkHCwk9sZxvCDrL4PWR1NFxhx99iAM2FRjA3KwLpzLTv4bxxl&id=61592279054910",
+    "confidence": "Demo only, no verified SKU or inventory"
+  },
+  {
+    "id": "edition-b0",
+    "name": "Гитарын өсгөгч · Club",
+    "category": "Өсгөгч",
+    "brand": "Demo A",
+    "images": [
+      "/img/b0.webp"
+    ],
+    "spec": "30 Вт",
+    "description": "Өөрийн гитараа холбоод цэвэр болон өтгөн дуугаралтыг бага түвшнээс эхлэн туршаарай.",
+    "variants": [
+      {
+        "label": "Black",
+        "price": 745000,
+        "stock": 3
+      }
+    ],
+    "featured": true,
+    "fresh": false,
+    "version": 1,
+    "archived": false,
+    "reference": "https://www.facebook.com/permalink.php?story_fbid=pfbid0AYP5KmJtrzzVvBfzhkHCwk9sZxvCDrL4PWR1NFxhx99iAM2FRjA3KwLpzLTv4bxxl&id=61592279054910",
+    "confidence": "Demo only, no verified SKU or inventory"
+  },
+  {
+    "id": "edition-b1",
+    "name": "Гитарын өсгөгч · Studio",
+    "category": "Өсгөгч",
+    "brand": "Demo B",
+    "images": [
+      "/img/b1.webp"
+    ],
+    "spec": "50 Вт",
+    "description": "Өөрийн гитараа холбоод цэвэр болон өтгөн дуугаралтыг бага түвшнээс эхлэн туршаарай.",
+    "variants": [
+      {
+        "label": "Ivory",
+        "price": 1160000,
+        "stock": 2
+      }
+    ],
+    "featured": false,
+    "fresh": false,
+    "version": 1,
+    "archived": false,
+    "reference": "https://www.facebook.com/permalink.php?story_fbid=pfbid0AYP5KmJtrzzVvBfzhkHCwk9sZxvCDrL4PWR1NFxhx99iAM2FRjA3KwLpzLTv4bxxl&id=61592279054910",
+    "confidence": "Demo only, no verified SKU or inventory"
+  },
+  {
+    "id": "edition-b2",
+    "name": "Overdrive эффект",
+    "category": "Дагалдах хэрэгсэл",
+    "brand": "Demo C",
+    "images": [
+      "/img/b2.webp"
+    ],
+    "spec": "9 В",
+    "description": "Гитарын анхны өнгийг хадгалж, хөтлөх аяандаа бага багаар хүч нэмээрэй.",
+    "variants": [
+      {
+        "label": "Forest",
+        "price": 265000,
+        "stock": 7
+      }
+    ],
+    "featured": false,
+    "fresh": false,
+    "version": 1,
+    "archived": false,
+    "reference": "https://www.facebook.com/permalink.php?story_fbid=pfbid0AYP5KmJtrzzVvBfzhkHCwk9sZxvCDrL4PWR1NFxhx99iAM2FRjA3KwLpzLTv4bxxl&id=61592279054910",
+    "confidence": "Demo only, no verified SKU or inventory"
+  },
+  {
+    "id": "edition-b3",
+    "name": "Тайзны микрофон",
+    "category": "Микрофон",
+    "brand": "Demo A",
+    "images": [
+      "/img/b3.webp"
+    ],
+    "spec": "Динамик",
+    "description": "Тайзан дээр дуулахдаа микрофоноо хэд хэдэн зайнаас туршиж үзээрэй.",
+    "variants": [
+      {
+        "label": "Black",
+        "price": 360000,
+        "stock": 12
+      }
+    ],
+    "featured": false,
+    "fresh": false,
+    "version": 1,
+    "archived": false,
+    "reference": "https://www.facebook.com/permalink.php?story_fbid=pfbid0AYP5KmJtrzzVvBfzhkHCwk9sZxvCDrL4PWR1NFxhx99iAM2FRjA3KwLpzLTv4bxxl&id=61592279054910",
+    "confidence": "Demo only, no verified SKU or inventory"
+  },
+  {
+    "id": "edition-b4",
+    "name": "Студийн чихэвч",
+    "category": "Дагалдах хэрэгсэл",
+    "brand": "Demo B",
+    "images": [
+      "/img/b4.webp"
+    ],
+    "spec": "Хаалттай",
+    "description": "Бичлэгээ танил дуунаас эхэлж сонсоод, нам болон өндөр өнгөний ялгааг ажиглаарай.",
+    "variants": [
+      {
+        "label": "Black",
+        "price": 420000,
+        "stock": 9
+      }
+    ],
+    "featured": true,
+    "fresh": false,
+    "version": 1,
+    "archived": false,
+    "reference": "https://www.facebook.com/permalink.php?story_fbid=pfbid0AYP5KmJtrzzVvBfzhkHCwk9sZxvCDrL4PWR1NFxhx99iAM2FRjA3KwLpzLTv4bxxl&id=61592279054910",
+    "confidence": "Demo only, no verified SKU or inventory"
+  },
+  {
+    "id": "edition-b5",
+    "name": "Морин хийл",
+    "category": "Чавхдаст хөгжим",
+    "brand": "Demo C",
+    "images": [
+      "/img/b5.webp"
+    ],
+    "spec": "4 чавхдас",
+    "description": "Нумын даралтаа өөрчилж, намуухан болон тод эгшгийг харьцуулж үзээрэй.",
+    "variants": [
+      {
+        "label": "Walnut",
+        "price": 1980000,
+        "stock": 1
+      }
+    ],
+    "featured": false,
+    "fresh": false,
+    "version": 1,
+    "archived": false,
+    "reference": "https://www.facebook.com/permalink.php?story_fbid=pfbid0AYP5KmJtrzzVvBfzhkHCwk9sZxvCDrL4PWR1NFxhx99iAM2FRjA3KwLpzLTv4bxxl&id=61592279054910",
+    "confidence": "Demo only, no verified SKU or inventory"
+  },
+  {
+    "id": "edition-b6",
+    "name": "Флейт",
+    "category": "Үлээвэр хөгжим",
+    "brand": "Demo A",
+    "images": [
+      "/img/b6.webp"
+    ],
+    "spec": "Концертын",
+    "description": "Амьсгалынхаа хүчийг өөрчлөхөд эгшиг хэрхэн хувирахыг сонсоорой.",
+    "variants": [
+      {
+        "label": "Silver",
+        "price": 780000,
+        "stock": 3
+      }
+    ],
+    "featured": false,
+    "fresh": false,
+    "version": 1,
+    "archived": false,
+    "reference": "https://www.facebook.com/permalink.php?story_fbid=pfbid0AYP5KmJtrzzVvBfzhkHCwk9sZxvCDrL4PWR1NFxhx99iAM2FRjA3KwLpzLTv4bxxl&id=61592279054910",
+    "confidence": "Demo only, no verified SKU or inventory"
+  },
+  {
+    "id": "edition-b7",
+    "name": "Жижиг бөмбөр",
+    "category": "Бөмбөр",
+    "brand": "Demo B",
+    "images": [
+      "/img/b7.webp"
+    ],
+    "spec": "14 инч",
+    "description": "Иж бүрдэл сонгохдоо өрөөний хэмжээ болон бэлтгэл хийх орчноо тооцоорой.",
+    "variants": [
+      {
+        "label": "Ruby",
+        "price": 399000,
+        "stock": 4
+      }
+    ],
+    "featured": false,
+    "fresh": false,
+    "version": 1,
+    "archived": false,
+    "reference": "https://www.facebook.com/permalink.php?story_fbid=pfbid0AYP5KmJtrzzVvBfzhkHCwk9sZxvCDrL4PWR1NFxhx99iAM2FRjA3KwLpzLTv4bxxl&id=61592279054910",
+    "confidence": "Demo only, no verified SKU or inventory"
+  },
+  {
+    "id": "edition-b8",
+    "name": "Конга хос бөмбөр",
+    "category": "Бөмбөр",
+    "brand": "Demo C",
+    "images": [
+      "/img/b8.webp"
+    ],
+    "spec": "Хос",
+    "description": "Иж бүрдэл сонгохдоо өрөөний хэмжээ болон бэлтгэл хийх орчноо тооцоорой.",
+    "variants": [
+      {
+        "label": "Natural",
+        "price": 1150000,
+        "stock": 0
+      }
+    ],
+    "featured": false,
+    "fresh": false,
+    "version": 1,
+    "archived": false,
+    "reference": "https://www.facebook.com/permalink.php?story_fbid=pfbid0AYP5KmJtrzzVvBfzhkHCwk9sZxvCDrL4PWR1NFxhx99iAM2FRjA3KwLpzLTv4bxxl&id=61592279054910",
+    "confidence": "Demo only, no verified SKU or inventory"
+  }
+]
