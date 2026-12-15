@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 import { flushSync } from "react-dom";
 import {
   useEffect,
@@ -250,7 +250,7 @@ export default function Home() {
       setShop(await api<Shop>());
       err("");
     } catch {
-      err("Мэдээлэл шинэчлэгдсэнгүй. Дахин ачаална уу.");
+      
     }
   };
   useEffect(() => {
